@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import Sidebar from '../components/sidebar';
+import ProjectPortfolio from '../components/ProjectPortfolio';
 import '../css/webstructure.css';
 import { useNavigate } from 'react-router-dom';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
@@ -41,12 +42,12 @@ function Work() {
         },
         {
             title: "Digital Machine Inspection Checklist",
-            desc: "Built structured digital checklist applications ensuring factory operators adhered to ISO/standardized maintenance protocols.",
+            desc: "Built digital maintenance checklists to capture machine inspections and operational records for equipment including Datacon and Wirebond.",
             tag: "PROCESS CONTROL",
         },
         {
             title: "Gas Farm Critical Alert Engine",
-            desc: "Built a monitoring system where operators logged gas pressure values into the centralized database, triggering automated email warnings upon anomaly detection.",
+            desc: "Implemented weekly Gas Farm checklist workflows for hydrogen, helium and oxygen facilities, with automated email alerts.",
             tag: "ALERTS / TELEMETRY",
         },
         {
@@ -62,12 +63,12 @@ function Work() {
     ];
 
     const galleryImages = [
-        { src: 'images/1.jpeg', title: 'Pass Over System Interface', desc: 'Customized operator handoff and workflow orchestration screen.' },
-        { src: 'images/2.jpeg', title: 'Oven Temperature Telemetry', desc: 'Real-time thermal sensor charts and threshold monitoring feed.' },
-        { src: 'images/3.jpeg', title: 'eDowntime Dashboard View', desc: 'Production line machine efficiency and uptime status graphs.' },
-        { src: 'images/4.jpeg', title: 'Machine Digital Checklist', desc: 'Standard operating maintenance checklist for operators.' },
-        { src: 'images/5.jpeg', title: 'Gas Farm Monitoring Feed', desc: 'Pressure sensor logging and automated email alert trigger system.' },
-        { src: 'images/6.jpeg', title: 'Operational Machine Checklist', desc: 'Equipment verification and quality assurance logging portal.' },
+        { src: '/images/1.jpeg', title: 'Internship at Coherent', desc: 'A photo outside the Coherent facility during my industry internship.' },
+        { src: '/images/2.jpeg', title: 'Workplace Team Photo', desc: 'A group photo from my internship experience.' },
+        { src: '/images/3.jpeg', title: 'Internship Memories', desc: 'A photo from my time learning and working at Coherent.' },
+        { src: '/images/4.jpeg', title: 'Computer Hardware', desc: 'Internal computer components documented during the internship.' },
+        { src: '/images/5.jpeg', title: 'Industrial Computer', desc: 'An industrial computer photographed in the workplace.' },
+        { src: '/images/6.jpeg', title: 'e-Downtime Development Log', desc: 'Internship logbook entry documenting user-access tracking, SQL queries and dashboard work.' },
     ];
 
     const nextImage = () => {
@@ -109,7 +110,7 @@ function Work() {
                             </span>
                         </div>
                         <div className="font-mono text-xs text-slate-400 bg-slate-900/80 px-3 py-1 rounded border border-cyan-500/20">
-                            ROLE: PROGRAMMER // INDUSTRIAL TELEMETRY
+                            EXPERIENCE // PROJECTS // LEADERSHIP
                         </div>
                     </div>
 
@@ -122,7 +123,7 @@ function Work() {
                                     WORK & <span className="bg-gradient-to-r from-cyan-400 via-yellow-300 to-fuchsia-400 bg-clip-text text-transparent">EXPERIENCE</span>
                                 </h1>
                                 <p className="font-space text-slate-300 text-sm md:text-base">
-                                    Operational deployments in high-precision manufacturing, telemetry automation, and real-time monitoring.
+                                    Software development in semiconductor manufacturing, educational platforms, AI projects and student leadership.
                                 </p>
                             </div>
 
@@ -132,21 +133,21 @@ function Work() {
                                     <div>
                                         <h3 className="font-orbitron text-xl font-bold text-cyan-300 flex items-center gap-2">
                                             <FontAwesomeIcon icon={faBriefcase} className="text-yellow-400 text-base" />
-                                            Programmer
+                                            Software Developer Intern
                                         </h3>
                                         <div className="flex items-center gap-2 font-mono text-sm text-slate-300 mt-1">
                                             <FontAwesomeIcon icon={faBuilding} className="text-cyan-400" />
-                                            Coherent Corp
+                                            Coherent Corp · Chemor, Perak
                                         </div>
                                     </div>
                                     <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-950/80 border border-cyan-500/40 text-cyan-300 font-mono text-xs">
                                         <FontAwesomeIcon icon={faCalendarAlt} />
-                                        6 MONTHS DURATION
+                                        22 AUG 2023 – 6 JAN 2024
                                     </div>
                                 </div>
 
                                 <p className="font-space text-slate-300 text-sm leading-relaxed">
-                                    Contributed to critical operational software, telemetry data collection, machine downtime tracking, and sensor monitoring across active fab production equipment.
+                                    Completed a 20-week industry internship building internal manufacturing and maintenance applications with C#, ASP.NET, JavaScript and SQL Server, including e-Downtime, digital inspection checklists and operational dashboards.
                                 </p>
 
                                 {/* Scrollable Deliverables List */}
@@ -180,6 +181,12 @@ function Work() {
                                 </div>
                             </div>
 
+                            <article className="cyber-glass p-5 rounded-xl border border-cyan-500/30 space-y-2">
+                                <p className="font-mono text-xs text-yellow-300">MARCH–MAY 2026 · UNIVERSITI UTARA MALAYSIA</p>
+                                <h2 className="font-orbitron text-lg font-bold text-cyan-300">Programming 2 Tutor</h2>
+                                <p className="font-space text-sm text-slate-300 leading-relaxed">Conducted weekly classes, prepared assessments and developed hands-on teaching materials with an emphasis on practical programming exercises.</p>
+                            </article>
+
                             {/* Action Navigation */}
                             <div className="flex flex-wrap gap-4 pt-2">
                                 <button
@@ -209,7 +216,7 @@ function Work() {
                             <div className="flex items-center justify-between">
                                 <h3 className="font-mono text-xs uppercase tracking-wider text-cyan-400 flex items-center gap-2">
                                     <FontAwesomeIcon icon={faImages} />
-                                    INTERACTIVE SYSTEM TELEMETRY VIEWER
+                                    INTERNSHIP PHOTO GALLERY
                                 </h3>
                                 <span className="font-mono text-[11px] text-yellow-300 bg-yellow-950/60 px-2 py-0.5 rounded border border-yellow-500/30">
                                     FRAME {activeImageIndex + 1} / {galleryImages.length}
@@ -315,7 +322,7 @@ function Work() {
                         </div>
 
                     </div>
-
+                    <ProjectPortfolio />
                 </div>
             </div>
 

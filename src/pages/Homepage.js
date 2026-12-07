@@ -21,7 +21,7 @@ function Homepage() {
                         {/* Futuristic Status Badge */}
                         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-950/60 border border-cyan-500/40 text-cyan-300 text-xs sm:text-sm font-mono shadow-[0_0_15px_rgba(0,240,255,0.2)]">
                             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-                            <span className="font-semibold tracking-wider">[ SYSTEM ONLINE // READY FOR HIRE ]</span>
+                            <span className="font-semibold tracking-wider">[ UUM UNDERGRADUATE // CLASS OF 2027 ]</span>
                         </div>
 
                         {/* Title & Name */}
@@ -33,30 +33,36 @@ function Homepage() {
                                 I'M <span className="bg-gradient-to-r from-cyan-400 via-yellow-300 to-fuchsia-500 bg-clip-text text-transparent drop-shadow-[0_0_25px_rgba(0,240,255,0.4)]">GURMIT</span>
                             </h1>
                             <h2 className="text-xl sm:text-2xl md:text-3xl font-orbitron font-semibold text-slate-300 tracking-wider">
-                                AI & Full-Stack Software Engineer
+                                AI & Full-Stack Developer
                             </h2>
                         </div>
 
                         {/* Description */}
                         <p className="text-slate-300 text-base sm:text-lg font-space leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                            Pioneering intelligent software solutions with expertise in <span className="text-cyan-400 font-semibold">AI Neural Networks</span>, <span className="text-yellow-300 font-semibold">Full-Stack Web Systems</span>, and <span className="text-fuchsia-400 font-semibold">Real-Time Cloud Architectures</span>. Awarded Gold at international research summits.
+                            Information Technology undergraduate at UUM, specialising in <span className="text-cyan-400 font-semibold">Intelligent Systems</span>. I build <span className="text-yellow-300 font-semibold">full-stack learning platforms</span>, machine learning models and computer vision prototypes, with software development experience in semiconductor manufacturing.
                         </p>
 
                         {/* Tech Stats HUD Grid */}
                         <div className="grid grid-cols-3 gap-3 max-w-lg mx-auto lg:mx-0 py-2">
                             <div className="cyber-glass p-3 rounded-lg border border-cyan-500/30 text-center">
-                                <div className="text-cyan-400 font-orbitron font-bold text-lg sm:text-xl">3.94</div>
-                                <div className="text-[10px] sm:text-xs font-mono text-slate-400 uppercase tracking-wider">CGPA Score</div>
+                                <div className="text-cyan-400 font-orbitron font-bold text-lg sm:text-xl">3.92</div>
+                                <div className="text-[10px] sm:text-xs font-mono text-slate-400 uppercase tracking-wider">UUM CGPA / 4.00</div>
                             </div>
                             <div className="cyber-glass p-3 rounded-lg border border-fuchsia-500/30 text-center">
-                                <div className="text-fuchsia-400 font-orbitron font-bold text-lg sm:text-xl">GOLD</div>
-                                <div className="text-[10px] sm:text-xs font-mono text-slate-400 uppercase tracking-wider">iDRIVE Award</div>
+                                <div className="text-fuchsia-400 font-orbitron font-bold text-lg sm:text-xl">1ST</div>
+                                <div className="text-[10px] sm:text-xs font-mono text-slate-400 uppercase tracking-wider">KL20 Team Pitch</div>
                             </div>
                             <div className="cyber-glass p-3 rounded-lg border border-yellow-500/30 text-center">
-                                <div className="text-yellow-300 font-orbitron font-bold text-lg sm:text-xl">10+</div>
-                                <div className="text-[10px] sm:text-xs font-mono text-slate-400 uppercase tracking-wider">Awards & Projs</div>
+                                <div className="text-yellow-300 font-orbitron font-bold text-lg sm:text-xl">SILVER</div>
+                                <div className="text-[10px] sm:text-xs font-mono text-slate-400 uppercase tracking-wider">IIMOS 2026</div>
                             </div>
                         </div>
+
+                        <button onClick={() => navigate('/awards')} className="block mx-auto lg:mx-0 text-left cyber-glass rounded-lg border border-yellow-400/30 p-4 hover:border-yellow-400 transition-colors">
+                            <span className="block font-mono text-xs text-yellow-300 mb-1">LATEST RECOGNITION // 2026</span>
+                            <span className="font-space text-sm text-slate-200">UUM Overall Best Student · Dean’s List A252 · International Innovation Jury</span>
+                            <span className="block font-mono text-xs text-cyan-300 mt-2">Explore achievements →</span>
+                        </button>
 
                         {/* Cyber Action Buttons */}
                         <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">

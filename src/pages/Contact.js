@@ -4,17 +4,27 @@ import '../css/webstructure.css';
 import { useNavigate } from 'react-router-dom';
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faFacebook, faInstagram, faLinkedin, faGithub } from "@fortawesome/free-brands-svg-icons";
-import { faSatelliteDish, faMapMarkerAlt, faHome, faExternalLinkAlt } from "@fortawesome/free-solid-svg-icons";
+import { faEnvelope, faSatelliteDish, faMapMarkerAlt, faHome, faExternalLinkAlt } from "@fortawesome/free-solid-svg-icons";
 
 function Contact() {
     const navigate = useNavigate();
 
     const commChannels = [
         {
+            name: "Email",
+            tag: "DIRECT CONTACT",
+            desc: "gurmitgs147@gmail.com — get in touch about development roles, teaching or project collaborations.",
+            url: "mailto:gurmitgs147@gmail.com",
+            icon: faEnvelope,
+            color: "text-emerald-400",
+            borderGlow: "hover:border-emerald-400/80",
+            btnColor: "bg-emerald-950/60 border-emerald-500/40 text-emerald-300 hover:bg-emerald-900/60",
+        },
+        {
             name: "LinkedIn",
             tag: "CH-01 // PROFESSIONAL",
             desc: "Connect for enterprise software engineering, AI collaborations & career opportunities.",
-            url: "https://www.linkedin.com/in/gurmit-singh-98b987201?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+            url: "https://www.linkedin.com/in/gurmit-singh-98b987201",
             icon: faLinkedin,
             color: "text-blue-400",
             borderGlow: "hover:border-blue-400/80 hover:shadow-[0_0_25px_rgba(96,165,250,0.35)]",
@@ -84,7 +94,7 @@ function Contact() {
                         </div>
 
                         {/* Transmission Channels Grid */}
-                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
                             {commChannels.map((ch, index) => (
                                 <div
                                     key={index}
@@ -127,7 +137,7 @@ function Contact() {
                         <div className="cyber-glass rounded-xl p-4 border border-cyan-500/20 flex flex-wrap items-center justify-between gap-4 text-xs font-mono text-slate-300">
                             <div className="flex items-center gap-2">
                                 <FontAwesomeIcon icon={faMapMarkerAlt} className="text-cyan-400" />
-                                <span>LOCATION: PENANG, MALAYSIA // GLOBAL REMOTE AVAILABLE</span>
+                                <span>LOCATION: IPOH, PERAK, MALAYSIA</span>
                             </div>
                             <div className="flex items-center gap-2">
                                 <FontAwesomeIcon icon={faSatelliteDish} className="text-yellow-400" />

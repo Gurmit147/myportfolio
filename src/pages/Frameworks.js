@@ -3,59 +3,22 @@ import Sidebar from '../components/sidebar';
 import '../css/webstructure.css';
 import { useNavigate } from 'react-router-dom';
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faReact, faLaravel, faFlutter, faNodeJs, faAngular, faVuejs } from "@fortawesome/free-brands-svg-icons";
+import { faReact, faLaravel, faFlutter, faNodeJs } from "@fortawesome/free-brands-svg-icons";
 import { faArrowRight, faArrowLeft, faCubes, faLayerGroup } from "@fortawesome/free-solid-svg-icons";
 
 function Frameworks() {
     const navigate = useNavigate();
 
     const frameworks = [
-        {
-            name: "React.js & Modern SPA Ecosystem",
-            level: 85,
-            gradient: "from-cyan-400 to-blue-600",
-            glow: "rgba(0, 240, 255, 0.8)",
-            tier: "CORE // 85%",
-            icon: faReact,
-            desc: "Component architecture, hooks, state management & reactive UI",
-        },
-        {
-            name: "Django & Django REST Framework",
-            level: 70,
-            gradient: "from-emerald-400 to-teal-600",
-            glow: "rgba(52, 211, 153, 0.8)",
-            tier: "ADVANCED // 70%",
-            icon: faLayerGroup,
-            desc: "Secure backend APIs, ORM modeling, auth & AI model pipelines",
-        },
-        {
-            name: "Node.js & Express / REST Architecture",
-            level: 65,
-            gradient: "from-lime-400 to-green-600",
-            glow: "rgba(163, 230, 53, 0.8)",
-            tier: "PROFICIENT // 65%",
-            icon: faNodeJs,
-            desc: "Asynchronous I/O microservices, event-driven web services",
-        },
-        {
-            name: "Laravel & PHP MVC Architecture",
-            level: 60,
-            gradient: "from-red-400 to-rose-600",
-            glow: "rgba(244, 63, 94, 0.8)",
-            tier: "PROFICIENT // 60%",
-            icon: faLaravel,
-            desc: "Full-stack MVC applications, database migrations & blade templating",
-        },
-        {
-            name: "Flutter & Cross-Platform Mobile",
-            level: 50,
-            gradient: "from-sky-400 to-indigo-500",
-            glow: "rgba(56, 189, 248, 0.8)",
-            tier: "INTERMEDIATE // 50%",
-            icon: faFlutter,
-            desc: "Declarative UI rendering, cross-platform mobile prototypes",
-        },
-    ];
+        { name: "React · Vite · Tailwind CSS", icon: faReact, desc: "Learning portals, reusable components and responsive interfaces" },
+        { name: "Node.js · Express", icon: faNodeJs, desc: "REST APIs, JWT authentication, role-based access and file uploads" },
+        { name: "Django · Flask · ASP.NET", icon: faLayerGroup, desc: "Educational platforms, model inference and manufacturing web applications" },
+        { name: "TensorFlow · Keras · scikit-learn", icon: faCubes, desc: "CNNs, multilayer perceptrons, Random Forest and model evaluation" },
+        { name: "OpenCV · YOLO · EasyOCR", icon: faLayerGroup, desc: "Object detection, licence plate recognition and webcam prototypes" },
+        { name: "Flutter", icon: faFlutter, desc: "Mobile interfaces for academic prototypes" },
+        { name: "Firebase · MongoDB Atlas · SQL Server", icon: faLayerGroup, desc: "Realtime data, learning resources and manufacturing records" },
+        { name: "Git · GitHub · Vercel · Render", icon: faCubes, desc: "Version control and deployment; Bootstrap, jQuery, Axios and Chart.js" },
+        ];
 
     return (
         <div className="min-h-screen relative overflow-hidden flex items-center justify-center pt-20 md:pt-8 pb-12">
@@ -86,39 +49,19 @@ function Frameworks() {
                                     DEV <span className="bg-gradient-to-r from-cyan-400 via-fuchsia-400 to-yellow-300 bg-clip-text text-transparent">FRAMEWORKS</span>
                                 </h1>
                                 <p className="font-space text-slate-300 text-sm md:text-base">
-                                    Architecting modern reactive client-side experiences and high-throughput backend services.
+                                    Frameworks, AI libraries, databases and tools used in my latest projects and internship.
                                 </p>
                             </div>
 
-                            {/* Power Level Bars */}
-                            <div className="space-y-4">
-                                {frameworks.map((fw, index) => (
-                                    <div key={index} className="cyber-glass p-3.5 rounded-lg border border-cyan-500/20 hover:border-cyan-400/60 transition-all">
-                                        <div className="flex justify-between items-center mb-1">
-                                            <div className="flex items-center gap-2">
-                                                <FontAwesomeIcon icon={fw.icon} className="text-cyan-400 text-sm" />
-                                                <span className="font-space font-semibold text-sm sm:text-base text-slate-100">
-                                                    {fw.name}
-                                                </span>
-                                            </div>
-                                            <span className="font-mono text-xs font-bold text-fuchsia-300 bg-fuchsia-950/80 px-2 py-0.5 rounded border border-fuchsia-500/30">
-                                                {fw.tier}
-                                            </span>
-                                        </div>
-
-                                        <p className="font-mono text-[11px] text-slate-400 mb-2">{fw.desc}</p>
-
-                                        {/* Energy Gauge Bar */}
-                                        <div className="w-full bg-slate-950/80 rounded-full h-2.5 p-0.5 border border-slate-800">
-                                            <div
-                                                className={`h-full rounded-full bg-gradient-to-r ${fw.gradient} transition-all duration-1000`}
-                                                style={{
-                                                    width: `${fw.level}%`,
-                                                    boxShadow: `0 0 12px ${fw.glow}`,
-                                                }}
-                                            ></div>
-                                        </div>
-                                    </div>
+                            <div className="space-y-3">
+                                {frameworks.map(fw => (
+                                    <article key={fw.name} className="cyber-glass p-4 rounded-lg border border-cyan-500/20 hover:border-cyan-400/60 transition-colors">
+                                        <h2 className="font-space font-semibold text-base text-slate-100 flex items-center gap-2">
+                                            <FontAwesomeIcon icon={fw.icon} className="text-cyan-400 text-sm" />
+                                            {fw.name}
+                                        </h2>
+                                        <p className="font-space text-sm text-slate-400 mt-2 leading-relaxed">{fw.desc}</p>
+                                    </article>
                                 ))}
                             </div>
 
@@ -168,10 +111,10 @@ function Frameworks() {
                                         <FontAwesomeIcon icon={faNodeJs} color="#39ff14" />
                                     </div>
                                     <div className="face5">
-                                        <FontAwesomeIcon icon={faAngular} color="#ef4444" />
+                                        <FontAwesomeIcon icon={faCubes} color="#ef4444" />
                                     </div>
                                     <div className="face6">
-                                        <FontAwesomeIcon icon={faVuejs} color="#10b981" />
+                                        <FontAwesomeIcon icon={faLayerGroup} color="#10b981" />
                                     </div>
                                 </div>
                             </div>

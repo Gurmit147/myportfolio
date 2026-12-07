@@ -1,3 +1,21 @@
+.achievement-dialog {
+    width: min(92vw, 64rem);
+    max-height: 92vh;
+    margin: auto;
+    padding: 0;
+    overflow: auto;
+    color: #e2e8f0;
+    background: #030712;
+    border: 1px solid #22d3ee;
+    border-radius: 1rem;
+    box-shadow: 0 0 50px rgba(0, 240, 255, 0.25);
+}
+
+.achievement-dialog::backdrop {
+    background: rgba(0, 0, 0, 0.9);
+    backdrop-filter: blur(8px);
+}
+
 /* Futuristic Cyber Buttons */
 .btn-language {
     z-index: 10;

@@ -10,47 +10,13 @@ function Languages() {
     const navigate = useNavigate();
 
     const languages = [
-        {
-            name: "HTML5 / Modern CSS3 / JavaScript",
-            level: 95,
-            gradient: "from-cyan-400 to-blue-500",
-            glow: "rgba(0, 240, 255, 0.8)",
-            tier: "CORE // 95%",
-            icon: faJs,
-        },
-        {
-            name: "Python (AI / Machine Learning / Back-End)",
-            level: 80,
-            gradient: "from-yellow-400 to-amber-500",
-            glow: "rgba(250, 204, 21, 0.8)",
-            tier: "ADVANCED // 80%",
-            icon: faPython,
-        },
-        {
-            name: "Java (OOP / Enterprise & Algorithms)",
-            level: 65,
-            gradient: "from-orange-400 to-red-500",
-            glow: "rgba(249, 115, 22, 0.8)",
-            tier: "PROFICIENT // 65%",
-            icon: faJava,
-        },
-        {
-            name: "PHP (Full-Stack / Legacy & Modern)",
-            level: 60,
-            gradient: "from-purple-400 to-indigo-500",
-            glow: "rgba(168, 85, 247, 0.8)",
-            tier: "PROFICIENT // 60%",
-            icon: faPhp,
-        },
-        {
-            name: "TypeScript (Type-Safe Engineering)",
-            level: 45,
-            gradient: "from-sky-400 to-cyan-500",
-            glow: "rgba(56, 189, 248, 0.8)",
-            tier: "INTERMEDIATE // 45%",
-            icon: faTerminal,
-        },
-    ];
+        { name: "Python", icon: faPython, desc: "Machine learning, computer vision, data processing and backend applications" },
+        { name: "JavaScript · HTML · CSS", icon: faJs, desc: "Full-stack web applications, interactive interfaces and responsive layouts" },
+        { name: "Java", icon: faJava, desc: "Object-oriented programming and Programming 2 teaching" },
+        { name: "C# · SQL", icon: faTerminal, desc: "ASP.NET manufacturing applications and SQL Server at Coherent" },
+        { name: "PHP", icon: faPhp, desc: "Web development and database-backed applications" },
+        { name: "Arduino C/C++", icon: faTerminal, desc: "Serial commands, motor control and ultrasonic sensing" },
+        ];
 
     return (
         <div className="min-h-screen relative overflow-hidden flex items-center justify-center pt-20 md:pt-8 pb-12">
@@ -81,37 +47,19 @@ function Languages() {
                                     CORE <span className="bg-gradient-to-r from-cyan-400 via-yellow-300 to-fuchsia-400 bg-clip-text text-transparent">LANGUAGES</span>
                                 </h1>
                                 <p className="font-space text-slate-300 text-sm md:text-base">
-                                    Synthesizing high-level logic, algorithms, and real-time computation through multi-paradigm programming languages.
+                                    Languages used across my web applications, AI projects, teaching and industry internship.
                                 </p>
                             </div>
 
-                            {/* Power Level Bars */}
-                            <div className="space-y-4">
-                                {languages.map((lang, index) => (
-                                    <div key={index} className="cyber-glass p-3.5 rounded-lg border border-cyan-500/20 hover:border-cyan-400/60 transition-all">
-                                        <div className="flex justify-between items-center mb-2">
-                                            <div className="flex items-center gap-2">
-                                                <FontAwesomeIcon icon={lang.icon} className="text-cyan-400 text-sm" />
-                                                <span className="font-space font-semibold text-sm sm:text-base text-slate-100">
-                                                    {lang.name}
-                                                </span>
-                                            </div>
-                                            <span className="font-mono text-xs font-bold text-cyan-300 bg-cyan-950/80 px-2 py-0.5 rounded border border-cyan-500/30">
-                                                {lang.tier}
-                                            </span>
-                                        </div>
-
-                                        {/* Energy Gauge Bar */}
-                                        <div className="w-full bg-slate-950/80 rounded-full h-2.5 p-0.5 border border-slate-800">
-                                            <div
-                                                className={`h-full rounded-full bg-gradient-to-r ${lang.gradient} transition-all duration-1000`}
-                                                style={{
-                                                    width: `${lang.level}%`,
-                                                    boxShadow: `0 0 12px ${lang.glow}`,
-                                                }}
-                                            ></div>
-                                        </div>
-                                    </div>
+                            <div className="space-y-3">
+                                {languages.map(lang => (
+                                    <article key={lang.name} className="cyber-glass p-4 rounded-lg border border-cyan-500/20 hover:border-cyan-400/60 transition-colors">
+                                        <h2 className="font-space font-semibold text-base text-slate-100 flex items-center gap-2">
+                                            <FontAwesomeIcon icon={lang.icon} className="text-cyan-400 text-sm" />
+                                            {lang.name}
+                                        </h2>
+                                        <p className="font-space text-sm text-slate-400 mt-2 leading-relaxed">{lang.desc}</p>
+                                    </article>
                                 ))}
                             </div>
 
