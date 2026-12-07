@@ -42,22 +42,6 @@ function Homepage() {
                             Information Technology undergraduate at UUM, specialising in <span className="text-cyan-400 font-semibold">Intelligent Systems</span>. I build <span className="text-yellow-300 font-semibold">full-stack learning platforms</span>, machine learning models and computer vision prototypes, with software development experience in semiconductor manufacturing.
                         </p>
 
-                        {/* Tech Stats HUD Grid */}
-                        <div className="grid grid-cols-3 gap-3 max-w-lg mx-auto lg:mx-0 py-2">
-                            <div className="cyber-glass p-3 rounded-lg border border-cyan-500/30 text-center">
-                                <div className="text-cyan-400 font-orbitron font-bold text-lg sm:text-xl">3.92</div>
-                                <div className="text-[10px] sm:text-xs font-mono text-slate-400 uppercase tracking-wider">UUM CGPA / 4.00</div>
-                            </div>
-                            <div className="cyber-glass p-3 rounded-lg border border-fuchsia-500/30 text-center">
-                                <div className="text-fuchsia-400 font-orbitron font-bold text-lg sm:text-xl">1ST</div>
-                                <div className="text-[10px] sm:text-xs font-mono text-slate-400 uppercase tracking-wider">KL20 Team Pitch</div>
-                            </div>
-                            <div className="cyber-glass p-3 rounded-lg border border-yellow-500/30 text-center">
-                                <div className="text-yellow-300 font-orbitron font-bold text-lg sm:text-xl">SILVER</div>
-                                <div className="text-[10px] sm:text-xs font-mono text-slate-400 uppercase tracking-wider">IIMOS 2026</div>
-                            </div>
-                        </div>
-
                         <button onClick={() => navigate('/awards')} className="block mx-auto lg:mx-0 text-left cyber-glass rounded-lg border border-yellow-400/30 p-4 hover:border-yellow-400 transition-colors">
                             <span className="block font-mono text-xs text-yellow-300 mb-1">LATEST RECOGNITION // 2026</span>
                             <span className="font-space text-sm text-slate-200">UUM Overall Best Student · Dean’s List A252 · International Innovation Jury</span>
